@@ -1,0 +1,147 @@
+.recommendations-container {
+  max-width: 1200px;
+  margin: 2rem 0 2rem 2rem;
+  padding: 1rem;
+  color: #000;
+  background-color: #fff;
+  font-family: 'Jost', sans-serif;
+}
+
+h1, h2 {
+  font-size: 2rem;
+}
+
+.recommendations-container h1,
+.recommendations-container h2 {
+  color: #D4AF37; /* Gold */
+  margin-bottom: 1rem;
+}
+
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  background: #f0f0f0;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.filter-container label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #333;
+  flex: 1;
+  min-width: 220px;
+}
+
+.filter-container input[type="text"],
+.filter-container input[type="number"] {
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #000;
+  margin-top: 0.5rem;
+}
+
+.filter-container input[type="checkbox"] {
+  margin-right: 5px;
+  transform: scale(1.2);
+  margin-top: 0.5rem;
+}
+
+/* Grid for hotel cards */
+.recommendations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+/* Card styles */
+.recommendation-card {
+  background-color: #fdfdfd;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recommendation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.recommendation-card h3 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #000;
+}
+
+.recommendation-card p {
+  margin: 0.25rem 0;
+  color: #444;
+}
+
+/* Hotel images grid */
+.hotel-images {
+  margin-top: 0.5rem;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hotel-images img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 8px;
+  transition: transform 0.3s ease;
+}
+
+.hotel-images img:hover {
+  transform: scale(1.03);
+}
+
+/* Button for favorite or action */
+.recommendation-card button {
+  margin-top: 0.75rem;
+  padding: 0.6rem 1.2rem;
+  background-color: transparent;
+  border: 2px solid #D4AF37;
+  color: #D4AF37;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.recommendation-card button:hover {
+  background-color: #D4AF37;
+  color: #000;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .filter-container {
+    flex-direction: column;
+  }
+
+  .hotel-images {
+    flex-direction: column;
+  }
+
+  .hotel-images img {
+    width: 100%;
+  }
+
+  .recommendations-container {
+    margin: 1rem;
+  }
+}

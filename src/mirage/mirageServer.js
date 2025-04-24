@@ -1,6 +1,7 @@
 import { createServer, Model, Response } from 'miragejs';
 import hotelsData from './data/hotels.json';
 import countriesData from './data/countries.json';
+//import { sortBy } from 'lodash';
 
 export function makeServer({ environment = 'development' } = {}) {
   let server = createServer({
@@ -20,7 +21,7 @@ export function makeServer({ environment = 'development' } = {}) {
         lastName: 'Doe',
         fullName: 'John Doe',
         phone: '1234567890',
-        country: 'USA',
+        country: 'Kenya',
         isPhoneVerified: true,
         isEmailVerified: true,
       });
@@ -44,7 +45,62 @@ export function makeServer({ environment = 'development' } = {}) {
       // Add a logged-in user state to the server
       let loggedInUser = null;
 
-      this.passthrough('http://localhost:4000/*');
+
+      // Passthrough for backend requests
+      this.passthrough('http://localhost:5000/api/hotels/recommendations/:userId');
+      this.passthrough('http://localhost:5000/*');
+
+
+      /*    this.get("/recommendations", (_schema, request) => {
+            // Parse user preferences from query parameters
+            const userPreferences = {
+              city: request.queryParams.city,
+              priceRange: {
+                start: parseFloat(request.queryParams.priceStart),
+                end: parseFloat(request.queryParams.priceEnd),
+              },
+              rating: parseFloat(request.queryParams.rating),
+              sortBy: request.queryParams.sortBy,
+              benefits: request.queryParams.benefits
+                ? request.queryParams.benefits.split(",")
+                : [], // Split benefits into an array
+            };
+    
+            // Filtering logic
+            let filteredHotels = hotelsData.filter((hotel) => {
+              const isCityMatch = hotel.city.toLowerCase() === userPreferences.city.toLowerCase();
+              const isPriceMatch =
+                parseFloat(hotel.price) >= userPreferences.priceRange.start &&
+                parseFloat(hotel.price) <= userPreferences.priceRange.end;
+              const isRatingMatch =
+                Math.abs(parseFloat(hotel.ratings) - userPreferences.rating) <= 0.5;
+              const hasBenefits = userPreferences.benefits.every((benefit) =>
+                hotel.benefits.includes(benefit)
+              ); // Ensure all required benefits are present
+    
+              return isCityMatch && isPriceMatch && isRatingMatch && hasBenefits;
+            });
+    
+            // Sorting logic
+            if (userPreferences.sortBy === "priceLowToHigh") {
+              filteredHotels = filteredHotels.sort(
+                (a, b) => parseFloat(a.price) - parseFloat(b.price)
+              );
+            } else if (userPreferences.sortBy === "priceHighToLow") {
+              filteredHotels = filteredHotels.sort(
+                (a, b) => parseFloat(b.price) - parseFloat(a.price)
+              );
+            } else if (userPreferences.sortBy === "rating") {
+              filteredHotels = filteredHotels.sort(
+                (a, b) => parseFloat(b.ratings) - parseFloat(a.ratings)
+              );
+            }
+    
+            // Return the filtered and sorted hotels
+            return { data: filteredHotels };
+          });
+    */
+
 
       this.get('/users/auth-user', () => {
         if (loggedInUser) {
@@ -196,32 +252,33 @@ export function makeServer({ environment = 'development' } = {}) {
                 {
                   bookingId: 'BKG123',
                   bookingDate: '2024-01-10',
-                  hotelName: 'Seaside Resort',
+                  hotelName: 'Three Steers Hotel',
                   checkInDate: '2024-01-20',
                   checkOutDate: '2024-01-25',
-                  totalFare: '₹14,500',
+                  totalFare: 'KSh14,500',
                 },
                 {
                   bookingId: 'BKG124',
                   bookingDate: '2024-01-03',
-                  hotelName: 'Mountain Retreat',
+                  hotelName: 'Meru Slopes',
                   checkInDate: '2024-02-15',
                   checkOutDate: '2024-02-20',
-                  totalFare: '₹5,890',
+                  totalFare: 'KSh5,890',
                 },
                 {
                   bookingId: 'BKG125',
                   bookingDate: '2024-01-11',
-                  hotelName: 'City Central Hotel',
+                  hotelName: 'The Sarova Stanley',
                   checkInDate: '2024-03-01',
                   checkOutDate: '2024-03-05',
-                  totalFare: '₹21,700',
+                  totalFare: 'KSh21,700',
                 },
               ],
             },
           }
         );
       });
+
 
       this.get('/users/payment-methods', () => {
         return new Response(
@@ -245,7 +302,7 @@ export function makeServer({ environment = 'development' } = {}) {
                 },
                 {
                   id: '3',
-                  cardType: 'American Express',
+                  cardType: 'Visa',
                   cardNumber: '**** **** **** 9012',
                   expiryDate: '05/25',
                 },
@@ -288,28 +345,28 @@ export function makeServer({ environment = 'development' } = {}) {
               elements: [
                 {
                   code: 1211,
-                  name: 'Mumbai',
-                  imageUrl: '/images/cities/mumbai.jpg',
+                  name: 'Nairobi',
+                  imageUrl: '/images/cities/nairobi.jpg',
                 },
                 {
                   code: 1212,
-                  name: 'Bangkok',
-                  imageUrl: '/images/cities/bangkok.jpg',
+                  name: 'Mombasa',
+                  imageUrl: '/images/cities/mombasa.jpg',
                 },
                 {
                   code: 1213,
-                  name: 'London',
-                  imageUrl: '/images/cities/london.jpg',
+                  name: 'Nakuru',
+                  imageUrl: '/images/cities/nakuru.jpg',
                 },
                 {
                   code: 1214,
-                  name: 'Dubai',
-                  imageUrl: '/images/cities/dubai.jpg',
+                  name: 'Kisumu',
+                  imageUrl: '/images/cities/kisumu.jpg',
                 },
                 {
                   code: 1215,
-                  name: 'Oslo',
-                  imageUrl: '/images/cities/oslo.jpg',
+                  name: 'Naivasha',
+                  imageUrl: '/images/cities/naivasha.jpg',
                 },
               ],
             },
@@ -319,7 +376,7 @@ export function makeServer({ environment = 'development' } = {}) {
 
       this.get('/nearbyHotels', () => {
         const hotels = hotelsData.filter((hotel) => {
-          return hotel.city === 'pune';
+          return hotel.city === 'meru';
         });
         return new Response(
           200,
@@ -517,7 +574,7 @@ export function makeServer({ environment = 'development' } = {}) {
           {
             errors: [],
             data: {
-              elements: ['pune', 'bangalore', 'mumbai'],
+              elements: ['meru', 'bangalore', 'nairobi'],
             },
           }
         );
@@ -610,7 +667,7 @@ export function makeServer({ environment = 'development' } = {}) {
                       },
                       {
                         label: 'Total Fare',
-                        value: '₹14,500',
+                        value: 'KSh14,500',
                       },
                     ],
                   },

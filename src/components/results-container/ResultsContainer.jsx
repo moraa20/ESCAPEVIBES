@@ -8,6 +8,7 @@ import useOutsideClickHandler from 'hooks/useOutsideClickHandler';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faFilter } from '@fortawesome/free-solid-svg-icons';
 import Select from 'react-select';
+import Recommendations from 'components/Recommendations';
 
 /**
  * ResultsContainer Component
@@ -116,7 +117,9 @@ const ResultsContainer = (props) => {
               ))
             ) : (
               <EmptyHotelsState />
+              
             )}
+            <Recommendations />
           </div>
         </div>
       </div>

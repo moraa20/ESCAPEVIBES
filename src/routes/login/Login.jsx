@@ -10,10 +10,7 @@ import { LOGIN_MESSAGES } from 'utils/constants';
 
 /**
  * Login Component
- * Renders a login form allowing users to sign in to their account.
- * It handles user input for email and password, submits login credentials to the server,
- * and navigates the user to their profile upon successful authentication.
- * Displays an error message for invalid login attempts.
+ * Handles user login and fetches recommendations after successful authentication.
  */
 const Login = () => {
   const navigate = useNavigate();
@@ -23,45 +20,63 @@ const Login = () => {
     password: '',
   });
 
-  const [errorMessage, setErrorMessage] = useState(false);
+  const [errorMessage, setErrorMessage] = useState('');
+  const [recommendations, setRecommendations] = useState([]);
 
-  /**
-   * Handles input changes for the login form fields.
-   * Updates the loginData state with the field values.
-   * @param {Object} e - The event object from the input field.
-   */
   const handleInputChange = (e) => {
     setLoginData({ ...loginData, [e.target.name]: e.target.value });
   };
 
-  /**
-   * Handles the submission of the login form.
-   * Attempts to authenticate the user with the provided credentials.
-   * Navigates to the user profile on successful login or sets an error message on failure.
-   * @param {Object} e - The event object from the form submission.
-   */
-  const handleLoginSubmit = async (e) => {
-    e.preventDefault();
-
-    if (validations.validate('email', loginData.email)) {
-      const response = await networkAdapter.post('api/users/login', loginData);
-      if (response && response.data.token) {
-        context.triggerAuthCheck();
-        navigate('/user-profile');
-      } else if (response && response.errors.length > 0) {
-        setErrorMessage(response.errors[0]);
+  const fetchRecommendations = async (userId) => {
+    try {
+      const response = await networkAdapter.get(`api/hotels/recommendations/${userId}`);
+      if (response && response.data && response.data.recommendations) {
+        setRecommendations(response.data.recommendations);
+      } else {
+        console.error('No recommendations found.');
       }
-    } else {
-      setErrorMessage(LOGIN_MESSAGES.FAILED);
+    } catch (err) {
+      console.error('Error fetching recommendations:', err);
     }
   };
 
-  /**
-   * Clears the current error message displayed to the user.
-   */
-  const dismissError = () => {
-    setErrorMessage('');
+  const handleLoginSubmit = async (e) => {
+    e.preventDefault();
+
+    if (!validations.validate('email', loginData.email)) {
+      setErrorMessage('Invalid email format.');
+      return;
+    }
+
+    try {
+      const response = await networkAdapter.post('api/users/login', loginData);
+
+      if (response && response.data && response.data.token) {
+        // Save token and trigger authentication check
+        localStorage.setItem('token', response.data.token);
+        context.triggerAuthCheck();
+
+        // Navigate to user profile
+        navigate('/user-profile');
+
+        // Fetch user recommendations after successful login
+        if (response.data.user && response.data.user.id) {
+          fetchRecommendations(response.data.user.id);
+        } else {
+          setErrorMessage('Failed to fetch user details.');
+        }
+      } else if (response.errors && response.errors.length > 0) {
+        setErrorMessage(response.errors[0]);
+      } else {
+        setErrorMessage('Login failed.');
+      }
+    } catch (error) {
+      console.error('Login error:', error);
+      setErrorMessage('An error occurred during login.');
+    }
   };
+
+  const dismissError = () => setErrorMessage('');
 
   return (
     <>
@@ -146,10 +161,24 @@ const Login = () => {
         </div>
       </div>
       <div className="bg-slate-50 flex flex-col mx-auto w-full max-w-lg px-4">
-        <small className="text-slate-600">test user details</small>
+        <small className="text-slate-600">Test user details</small>
         <small className="text-slate-600">Email: user1@example.com</small>
         <small className="text-slate-600">Password: password1</small>
       </div>
+      {recommendations.length > 0 && (
+        <div className="container">
+          <h2>Recommended Hotels</h2>
+          <ul>
+            {recommendations.map((hotel) => (
+              <li key={hotel.name}>
+                <h3>{hotel.name}</h3>
+                <p>{hotel.location}</p>
+                <p>{hotel.amenities.join(', ')}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </>
   );
 };

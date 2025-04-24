@@ -4,34 +4,34 @@
     "images": [
       {
         "imageUrl": "/images/hotels/481481762/481481762.jpg",
-        "accessibleText": "hyatt pune hotel"
+        "accessibleText": "Three Steers Hotel"
       },
       {
         "imageUrl": "/images/hotels/481481762/525626081.jpg",
-        "accessibleText": "hyatt pune hotel"
+        "accessibleText": "Three Steers Hotel"
       },
       {
         "imageUrl": "/images/hotels/481481762/525626095.jpg",
-        "accessibleText": "hyatt pune hotel"
+        "accessibleText": "Three Steers Hotel"
       },
       {
         "imageUrl": "/images/hotels/481481762/525626104.jpg",
-        "accessibleText": "hyatt pune hotel"
+        "accessibleText": "Three Steers Hotel"
       },
       {
         "imageUrl": "/images/hotels/481481762/525626212.jpg",
-        "accessibleText": "hyatt pune hotel"
+        "accessibleText": "Three Steers Hotel"
       }
     ],
-    "title": "Hyatt Pune",
-    "subtitle": "Kalyani Nagar, Pune | 3.3 kms from city center",
+    "title": "Three Steers Hotel",
+    "subtitle": "Makutano, Meru | 3.3 kms from city center",
     "benefits": [
       "Free cancellation",
       "No prepayment needed – pay at the property"
     ],
     "price": "18900",
     "ratings": "5",
-    "city": "pune",
+    "city": "meru",
     "reviews": {
       "data": [
         {
@@ -147,11 +147,11 @@
     "images": [
       {
         "imageUrl": "/images/hotels/465660377/465660377.jpg",
-        "accessibleText": "Courtyard by Marriott Pune"
+        "accessibleText": "Alba Hotel"
       }
     ],
-    "title": "Courtyard by Marriott Pune Hinjewadi",
-    "subtitle": "500 meters from the Rajiv Gandhi Infotech Park",
+    "title": "Alba Hotel",
+    "subtitle": "500 meters from Makutano",
     "benefits": [
       "Free cancellation",
       "No prepayment needed – pay at the property",
@@ -160,17 +160,17 @@
     ],
     "price": "25300",
     "ratings": "4",
-    "city": "pune"
+    "city": "meru"
   },
   {
     "hotelCode": 71224,
     "images": [
       {
         "imageUrl": "/images/hotels/469186143/469186143.jpg",
-        "accessibleText": "The Westin Pune Koregaon Park"
+        "accessibleText": "Canopy View Hotel"
       }
     ],
-    "title": "The Westin Pune Koregaon Park",
+    "title": "Canopy View Hotel",
     "subtitle": "5.4 km from centre",
     "benefits": [
       "Free cancellation",
@@ -179,7 +179,7 @@
     ],
     "price": "11300",
     "ratings": "5",
-    "city": "pune"
+    "city": "meru"
   },
   {
     "hotelCode": 71225,
@@ -189,8 +189,8 @@
         "accessibleText": "Novotel Pune Viman Nagar Road"
       }
     ],
-    "title": "Novotel Pune Viman Nagar Road",
-    "subtitle": "Weikfield IT City Infopark | 7.1 km from centre",
+    "title": "Meru Slopes",
+    "subtitle": "Makutano | 7.1 km from centre",
     "benefits": [
       "Pets allowed",
       "Dinner + Lunch included",
@@ -199,18 +199,18 @@
     ],
     "price": "14599",
     "ratings": "3",
-    "city": "pune"
+    "city": "meru"
   },
   {
     "hotelCode": 71226,
     "images": [
       {
         "imageUrl": "/images/hotels/54360345/54360345.jpg",
-        "accessibleText": "Vivanta Pune"
+        "accessibleText": "Gatimene Gardens"
       }
     ],
-    "title": "Vivanta Pune",
-    "subtitle": "Xion Complex, | 14.2 km from centre",
+    "title": "Gatimene Gardens",
+    "subtitle": "Kemu | 14.2 km from centre",
     "benefits": [
       "Pets allowed",
       "Free wifi",
@@ -219,129 +219,534 @@
     ],
     "price": "9799",
     "ratings": "4.3",
-    "city": "pune"
+    "city": "meru"
   },
-  {
-    "hotelCode": 81223,
-    "images": [
+
+
+  
+    {
+      "hotelCode": 81223,
+      "images": [
+        {
+          "imageUrl": "/images/hotels/13800549/13800549.jpg",
+          "accessibleText": "Sankara"
+        }
+      ],
+      "title": "Sankara",
+      "subtitle": "200 metres from westlands",
+      "benefits": [
+        "Daily housekeeping",
+        "Safety deposit box",
+        "Free wifi",
+        "Outdoor swimming pool"
+      ],
+      "price": "34100",
+      "ratings": "4.2",
+      "city": "nairobi"
+    },
+    {
+      "hotelCode": 81224,
+      "images": [
+        {
+          "imageUrl": "/images/hotels/32810889/32810889.jpg",
+          "accessibleText": "The Sarova Stanley"
+        }
+      ],
+      "title": "The Sarova Stanley",
+      "subtitle": "24 km from Jommo kenyatta International Airport",
+      "benefits": [
+        "Airport shuttle",
+        "Spa and wellness centre",
+        "Free wifi",
+        "Tea/coffee maker in all rooms",
+        "Fitness centre"
+      ],
+      "price": "38460",
+      "ratings": "3.9",
+      "city": "nairobi"
+    },
+    {
+      "hotelCode": 81225,
+      "images": [
+        {
+          "imageUrl": "/images/hotels/503567645/503567645.jpg",
+          "accessibleText": "Villa Rosa Kempinski"
+        }
+      ],
+      "title": "Villa Rosa Kempinski",
+      "subtitle": "5.1 km from sarit centre, westlands",
+      "benefits": [
+        "Outdoor swimming pool",
+        "Spa and wellness centre",
+        "Free wifi",
+        "Free parking",
+        "Bar"
+      ],
+      "price": "17460",
+      "ratings": "4.9",
+      "city": "nairobi"
+    },
+    {
+      "hotelCode": 81226,
+      "images": [
+        {
+          "imageUrl": "/images/hotels/472036509/472036509.jpg",
+          "accessibleText": "Nairobi Serena Hotel"
+        }
+      ],
+      "title": "Nairobi Serena Hotel",
+      "subtitle": "In the heart of Nairobi, the business hub of Kenya's largest city",
+      "benefits": [
+        "Kitchen",
+        "Pets allowed",
+        "Free wifi",
+        "Free parking",
+        "24-hour front desk"
+      ],
+      "price": "12460",
+      "ratings": "3.5",
+      "city": "nairobi"
+    },
+    {
+      "hotelCode": 81227,
+      "images": [
+        {
+          "imageUrl": "/images/hotels/516847915/516847915.jpg",
+          "accessibleText": "Treebo Trend New Light Suites"
+        }
+      ],
+      "title": "Treebo Trend New Light Suites",
+      "subtitle": "6.2 km from The Heritage Centre & Aerospace Museum",
+      "benefits": [
+        "Non-smoking rooms",
+        "Laundry",
+        "Free wifi",
+        "Tea/coffee maker in all rooms"
+      ],
+      "price": "5460",
+      "ratings": "3.5",
+      "city": "bangalore"
+    },
+    {
+      "hotelCode": 81228,
+      "images": [
+        {
+          "imageUrl": "/images/hotels/513923904/513923904.jpg",
+          "accessibleText": "Renaissance Bengaluru Race Course Hotel"
+        }
+      ],
+      "title": "Renaissance Bengaluru Race Course Hotel",
+      "subtitle": "Located in the heart of Bengaluru",
+      "benefits": [
+        "Outdoor swimming pool",
+        "Spa and wellness centre",
+        "Airport shuttle",
+        "Bar"
+      ],
+      "price": "21460",
+      "ratings": "5",
+      "city": "bangalore"
+    },
+  
+    
       {
-        "imageUrl": "/images/hotels/13800549/13800549.jpg",
-        "accessibleText": "Taj Lands End"
-      }
-    ],
-    "title": "Taj Lands End",
-    "subtitle": "200 metres from the seafrontBandstand",
-    "benefits": [
-      "Daily housekeeping",
-      "Safety deposit box",
-      "Free wifi",
-      "Outdoor swimming pool"
-    ],
-    "price": "34100",
-    "ratings": "4.2",
-    "city": "mumbai"
-  },
-  {
-    "hotelCode": 81224,
-    "images": [
+        "hotelCode": 81229,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Aloepark Hotel"
+          }
+        ],
+        "title": "Aloepark Hotel",
+        "subtitle": "Located at Lakeview 1st Drive, Naivasha, Rift Valley",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "5",
+        "city": "naivasha"
+      },
       {
-        "imageUrl": "/images/hotels/32810889/32810889.jpg",
-        "accessibleText": "Trident Nariman Point"
-      }
-    ],
-    "title": "Trident Nariman Point",
-    "subtitle": "24 km from Chhatrapati Shivaji International Airport",
-    "benefits": [
-      "Airport shuttle",
-      "Spa and wellness centre",
-      "Free wifi",
-      "Tea/coffee maker in all rooms",
-      "Fitness centre"
-    ],
-    "price": "38460",
-    "ratings": "3.9",
-    "city": "mumbai"
-  },
-  {
-    "hotelCode": 81225,
-    "images": [
+        "hotelCode": 82222,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/516847915/516847915.jpg",
+            "accessibleText": "Panorama Park Hotel"
+          }
+        ],
+        "title": "Panorama Park Hotel",
+        "subtitle": "Situated off Moi South Lake Road, Naivasha, Rift Valley",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "4.5",
+        "city": "naivasha"
+      },
       {
-        "imageUrl": "/images/hotels/503567645/503567645.jpg",
-        "accessibleText": "Aurika - Luxury by Lemon Tree Hotels"
-      }
-    ],
-    "title": "Aurika - Luxury by Lemon Tree Hotels",
-    "subtitle": "5.1 km from Phoenix Market City Mall, Aurika",
-    "benefits": [
-      "Outdoor swimming pool",
-      "Spa and wellness centre",
-      "Free wifi",
-      "Free parking",
-      "Bar"
-    ],
-    "price": "17460",
-    "ratings": "4.9",
-    "city": "mumbai"
-  },
-  {
-    "hotelCode": 81226,
-    "images": [
+        "hotelCode": 82223,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Astorian Grand Hotel"
+          }
+        ],
+        "title": "Astorian Grand Hotel",
+        "subtitle": "Found at 1134, Naivasha, Rift Valley",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "4",
+        "city": "naivasha"
+      },
       {
-        "imageUrl": "/images/hotels/472036509/472036509.jpg",
-        "accessibleText": "Four Seasons Hotel Mumbai"
-      }
-    ],
-    "title": "Four Seasons Hotel Mumbai",
-    "subtitle": "In the heart of Worli, the business hub of India’s largest city",
-    "benefits": [
-      "Kitchen",
-      "Pets allowed",
-      "Free wifi",
-      "Free parking",
-      "24-hour front desk"
-    ],
-    "price": "12460",
-    "ratings": "3.5",
-    "city": "mumbai"
-  },
-  {
-    "hotelCode": 81227,
-    "images": [
+        "hotelCode": 82224,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Chambai Safari Hotel"
+          }
+        ],
+        "title": "Chambai Safari Hotel",
+        "subtitle": "Located on Moi South Lake Road, Naivasha, Rift Valley",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "3",
+        "city": "naivasha"
+      },
       {
-        "imageUrl": "/images/hotels/516847915/516847915.jpg",
-        "accessibleText": "Treebo Trend New Light Suites"
-      }
-    ],
-    "title": "Treebo Trend New Light Suites",
-    "subtitle": "6.2 km from The Heritage Centre & Aerospace Museum",
-    "benefits": [
-      "Non-smoking rooms",
-      "Laundry",
-      "Free wifi",
-      "Tea/coffee maker in all rooms"
-    ],
-    "price": "5460",
-    "ratings": "3.5",
-    "city": "bangalore"
-  },
-  {
-    "hotelCode": 81228,
-    "images": [
+        "hotelCode": 82225,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Eseriani The Hotel"
+          }
+        ],
+        "title": "Eseriani The Hotel",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "3.5",
+        "city": "naivasha"
+      },
       {
-        "imageUrl": "/images/hotels/513923904/513923904.jpg",
-        "accessibleText": "Renaissance Bengaluru Race Course Hotel"
+        "hotelCode": 82226,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Renaissance Bengaluru Race Course Hotel"
+          }
+        ],
+        "title": "Renaissance Bengaluru Race Course Hotel",
+        "subtitle": "Located in the heart of Bengaluru",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "5",
+        "city": "kisumu"
+      },
+      {
+        "hotelCode": 83224,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/13800549/13800549.jpg",
+            "accessibleText": "Hotel Sapphire"
+          }
+        ],
+        "title": "Hotel Sapphire",
+        "subtitle": "Located on Mwembe Tayari Road, Mombasa",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "5",
+        "city": "mombasa"
+      },
+      {
+        "hotelCode": 83225,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "CityBlue Creekside Hotel & Suites"
+          }
+        ],
+        "title": "CityBlue Creekside Hotel & Suites",
+        "subtitle": "Situated near Tudor Creek, next to Nyali Bridge",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "4.5",
+        "city": "mombasa"
+      },
+      {
+        "hotelCode": 83226,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Sentrim Castle Royal"
+          }
+        ],
+        "title": "Sentrim Castle Royal",
+        "subtitle": "Found at WMPC+X2F, Mombasa",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "5",
+        "city": "mombasa"
+      },
+      {
+        "hotelCode": 83227,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Alyusra Palm Tree Hotel"
+          }
+        ],
+        "title": "Alyusra Palm Tree Hotel",
+        "subtitle": "Positioned on Nkurumah Road, Mombasa",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "3.8",
+        "city": "mombasa"
+      },
+      {
+        "hotelCode": 83228,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Royal Court Hotel"
+          }
+        ],
+        "title": "Royal Court Hotel",
+        "subtitle": "Located on Haile Selassie Avenue, Mombasa",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "3.5",
+        "city": "mombasa"
+      },
+      {
+        "hotelCode": 83229,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Merica Hotel"
+          }
+        ],
+        "title": "Merica Hotel",
+        "subtitle": "Located on Kenyatta Avenue",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "5",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84222,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "The Legacy Hotel & Conference Centre"
+          }
+        ],
+        "title": "The Legacy Hotel & Conference Centre",
+        "subtitle": "Found on Maralal Road",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "3.5",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84223,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Eagle Palace Hotel"
+          }
+        ],
+        "title": "Eagle Palace Hotel",
+        "subtitle": "Situated at Ogingo Ogingo Avenue/Mburu Gichua Road",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "4.5",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84224,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Midland Hotel Nakuru"
+          }
+        ],
+        "title": "Midland Hotel Nakuru",
+        "subtitle": "Positioned on Geoffrey Kamau Avenue",
+        "benefits": [
+          "Outdoor swimming pool",
+          "Spa and wellness centre",
+          "Airport shuttle",
+          "Bar"
+        ],
+        "price": "21460",
+        "ratings": "4",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84226,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Stem Hotel"
+          }
+        ],
+        "title": "Stem Hotel",
+        "subtitle": "Situated near Pipeline area, Nakuru",
+        "benefits": [
+          "Swimming pool",
+          "Event hosting",
+          "Free parking",
+          "Bar and lounge"
+        ],
+        "price": "18000",
+        "ratings": "3.5",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84227,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Lake Nakuru Flamingo Lodge"
+          }
+        ],
+        "title": "Lake Nakuru Flamingo Lodge",
+        "subtitle": "Located near Lake Nakuru National Park",
+        "benefits": [
+          "Guided tours",
+          "Wildlife viewing",
+          "On-site restaurant",
+          "Free Wi-Fi"
+        ],
+        "price": "22000",
+        "ratings": "4",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84228,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Jarika County Lodge"
+          }
+        ],
+        "title": "Jarika County Lodge",
+        "subtitle": "Located near Nakuru CBD",
+        "benefits": [
+          "Budget-friendly rates",
+          "Garden views",
+          "Secure parking",
+          "Breakfast included"
+        ],
+        "price": "12000",
+        "ratings": "3",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84229,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Golden Palace"
+          }
+        ],
+        "title": "Golden Palace Hotel",
+        "subtitle": "Positioned near Shabaab area",
+        "benefits": [
+          "Meeting facilities",
+          "Family-friendly rooms",
+          "Free shuttle services",
+          "Restaurant and bar"
+        ],
+        "price": "16000",
+        "ratings": "3.5",
+        "city": "nakuru"
+      },
+      {
+        "hotelCode": 84230,
+        "images": [
+          {
+            "imageUrl": "/images/hotels/513923904/513923904.jpg",
+            "accessibleText": "Bontana Hotel"
+          }
+        ],
+        "title": "Bontana Hotel",
+        "subtitle": "Located on Kenyatta Avenue, Nakuru",
+        "benefits": [
+          "Swimming pool",
+          "Conference rooms",
+          "Laundry services",
+          "Free Wi-Fi"
+        ],
+        "price": "20000",
+        "ratings": "4",
+        "city": "nakuru"
       }
-    ],
-    "title": "Renaissance Bengaluru Race Course Hotel",
-    "subtitle": "Located in the heart of Bengaluru Renaissance Bengaluru Race Course Hotel",
-    "benefits": [
-      "Outdoor swimming poo",
-      "Spa and wellness centre",
-      "Airport shuttle",
-      "Bar"
-    ],
-    "price": "21460",
-    "ratings": "5",
-    "city": "bangalore"
-  }
+    
 ]

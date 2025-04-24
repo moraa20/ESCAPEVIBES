@@ -8,6 +8,7 @@ import { formatDate } from 'utils/date-helpers';
 import { useNavigate } from 'react-router-dom';
 import _debounce from 'lodash/debounce';
 
+
 /**
  * Home component that renders the main page of the application.
  * It includes a navigation bar, hero cover, popular locations, results container, and footer.
@@ -17,7 +18,7 @@ const Home = () => {
 
   // State variables
   const [isDatePickerVisible, setisDatePickerVisible] = useState(false);
-  const [locationInputValue, setLocationInputValue] = useState('pune');
+  const [locationInputValue, setLocationInputValue] = useState('Meru');
   const [numGuestsInputValue, setNumGuestsInputValue] = useState('');
   const [popularDestinationsData, setPopularDestinationsData] = useState({
     isLoading: true,
@@ -164,6 +165,9 @@ const Home = () => {
             hotelsResults={hotelsResults}
             enableFilters={false}
           />
+        
+
+
         </div>
       </div>
     </>
