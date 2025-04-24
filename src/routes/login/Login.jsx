@@ -6,7 +6,9 @@ import { AuthContext } from 'contexts/AuthContext';
 import { useNavigate } from 'react-router-dom';
 import validations from 'utils/validations';
 import Toast from 'components/ux/toast/Toast';
+/* eslint-disable no-unused-vars */
 import { LOGIN_MESSAGES } from 'utils/constants';
+/* eslint-disable no-unused-vars */
 
 /**
  * Login Component
